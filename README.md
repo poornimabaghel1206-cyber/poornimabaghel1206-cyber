@@ -11,7 +11,7 @@
 
 ## 🎓 About Me  
 - 📚 **BTech CSE(AIML) (AKTU)**  
-- 🌱 Currently learning **Data Structures & Algorithms (Python)**, and **AI Fundamentals**.  
+- 🌱 Currently learning **Data Structures & Algorithms (C++)**, and **AI Fundamentals**.  
 - 🧑‍💻 **AI/ML enthusiast**
 - 🎯 Passionate towards turning ideas into innovative **code and smart design**
 
